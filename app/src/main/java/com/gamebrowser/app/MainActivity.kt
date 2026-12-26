@@ -46,7 +46,7 @@ class MainActivity : AppCompatActivity() {
 
         val bar = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
         address = EditText(this).apply {
-            hint = "Search or enter website"; singleLine = true; textSize = 14f
+            hint = "Search or enter website"; isSingleLine = true; textSize = 14f
             setTextColor(Color.WHITE); setHintTextColor(0xFF9CA3AF.toInt())
             setBackgroundColor(0xFF1B2032.toInt()); setPadding(14, 4, 14, 4)
             imeOptions = EditorInfo.IME_ACTION_GO
