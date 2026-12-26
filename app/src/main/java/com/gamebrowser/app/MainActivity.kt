@@ -42,7 +42,7 @@ class MainActivity : AppCompatActivity() {
 
     private val blockedHosts = setOf(
         "doubleclick.net", "googlesyndication.com", "googleadservices.com",
-        "adservice.google.com", "adnxs.com", "adform.net", " تبلیغ",
+        "adservice.google.com", "adnxs.com", "adform.net",
         "scorecardresearch.com", "zedo.com", "taboola.com", "outbrain.com",
         "amazon-adsystem.com", "criteo.com", "pubmatic.com", "openx.net",
         "rubiconproject.com", "casalemedia.com", "moatads.com", "adsrvr.org",
